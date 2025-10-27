@@ -1,1 +1,5 @@
-# The Software Development Company
+<div align="center">
+    <picture>
+        <img src="../README.png">
+    </picture>
+</div>
